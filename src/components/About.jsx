@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { GraduationCap, Mail, Globe, MapPin, Cpu, Layers, Workflow } from 'lucide-react';
-import profilePic from '../assets/profile.jpg';
+import profilePic from '../assets/profile.png';
 
 const interests = [
   { icon: <Cpu className="w-4 h-4" />, label: 'Full-Stack Engineering' },
