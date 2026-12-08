@@ -1,7 +1,7 @@
 import React, { lazy, Suspense, useMemo } from 'react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
 import { ArrowRight, ArrowDown, Download, Mail } from 'lucide-react';
-import profilePic from '../assets/profile.jpg';
+import profilePic from '../assets/profile.png';
 const Lanyard = lazy(() => import('./Lanyard'));
 
 const RESUME_URL = '/resume/Venkata%20Ramana%20Achuta.pdf';
